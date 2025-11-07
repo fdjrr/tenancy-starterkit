@@ -18,7 +18,7 @@ class TenantController extends Controller
         ])->paginate($request->per_page)->withQueryString();
 
         return Inertia::render('tenants/index', [
-            'tenants' => $tenants
+            'tenants' => $tenants,
         ]);
     }
 
